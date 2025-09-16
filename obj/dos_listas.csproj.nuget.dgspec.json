@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Diseño 2\\Desktop\\CSharp_luis\\dos_listas\\dos_listas.csproj": {}
+    "/home/luis/Documentos/CSharp/dos_listas_while/dos_listas.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Diseño 2\\Desktop\\CSharp_luis\\dos_listas\\dos_listas.csproj": {
+    "/home/luis/Documentos/CSharp/dos_listas_while/dos_listas.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Diseño 2\\Desktop\\CSharp_luis\\dos_listas\\dos_listas.csproj",
+        "projectUniqueName": "/home/luis/Documentos/CSharp/dos_listas_while/dos_listas.csproj",
         "projectName": "dos_listas",
-        "projectPath": "C:\\Users\\Diseño 2\\Desktop\\CSharp_luis\\dos_listas\\dos_listas.csproj",
-        "packagesPath": "C:\\Users\\Diseño 2\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Diseño 2\\Desktop\\CSharp_luis\\dos_listas\\obj\\",
+        "projectPath": "/home/luis/Documentos/CSharp/dos_listas_while/dos_listas.csproj",
+        "packagesPath": "/home/luis/.nuget/packages/",
+        "outputPath": "/home/luis/Documentos/CSharp/dos_listas_while/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\Diseño 2\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "/home/luis/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net8.0"
@@ -32,11 +32,6 @@
           "warnAsError": [
             "NU1605"
           ]
-        },
-        "restoreAuditProperties": {
-          "enableAudit": "true",
-          "auditLevel": "low",
-          "auditMode": "direct"
         }
       },
       "frameworks": {
@@ -58,7 +53,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.414/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.119/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

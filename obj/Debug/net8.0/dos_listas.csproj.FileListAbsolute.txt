@@ -1,14 +1,29 @@
-C:\Users\Diseño 2\Desktop\CSharp_luis\dos_listas\obj\Debug\net8.0\dos_listas.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\Diseño 2\Desktop\CSharp_luis\dos_listas\obj\Debug\net8.0\dos_listas.AssemblyInfoInputs.cache
-C:\Users\Diseño 2\Desktop\CSharp_luis\dos_listas\obj\Debug\net8.0\dos_listas.AssemblyInfo.cs
-C:\Users\Diseño 2\Desktop\CSharp_luis\dos_listas\obj\Debug\net8.0\dos_listas.csproj.CoreCompileInputs.cache
-C:\Users\Diseño 2\Desktop\CSharp_luis\dos_listas\bin\Debug\net8.0\dos_listas.exe
-C:\Users\Diseño 2\Desktop\CSharp_luis\dos_listas\bin\Debug\net8.0\dos_listas.deps.json
-C:\Users\Diseño 2\Desktop\CSharp_luis\dos_listas\bin\Debug\net8.0\dos_listas.runtimeconfig.json
-C:\Users\Diseño 2\Desktop\CSharp_luis\dos_listas\bin\Debug\net8.0\dos_listas.dll
-C:\Users\Diseño 2\Desktop\CSharp_luis\dos_listas\bin\Debug\net8.0\dos_listas.pdb
-C:\Users\Diseño 2\Desktop\CSharp_luis\dos_listas\obj\Debug\net8.0\dos_listas.dll
-C:\Users\Diseño 2\Desktop\CSharp_luis\dos_listas\obj\Debug\net8.0\refint\dos_listas.dll
-C:\Users\Diseño 2\Desktop\CSharp_luis\dos_listas\obj\Debug\net8.0\dos_listas.pdb
-C:\Users\Diseño 2\Desktop\CSharp_luis\dos_listas\obj\Debug\net8.0\dos_listas.genruntimeconfig.cache
-C:\Users\Diseño 2\Desktop\CSharp_luis\dos_listas\obj\Debug\net8.0\ref\dos_listas.dll
+C:/Users/Diseño 2/Desktop/CSharp_luis/dos_listas/obj/Debug/net8.0/dos_listas.GeneratedMSBuildEditorConfig.editorconfig
+C:/Users/Diseño 2/Desktop/CSharp_luis/dos_listas/obj/Debug/net8.0/dos_listas.AssemblyInfoInputs.cache
+C:/Users/Diseño 2/Desktop/CSharp_luis/dos_listas/obj/Debug/net8.0/dos_listas.AssemblyInfo.cs
+C:/Users/Diseño 2/Desktop/CSharp_luis/dos_listas/obj/Debug/net8.0/dos_listas.csproj.CoreCompileInputs.cache
+C:/Users/Diseño 2/Desktop/CSharp_luis/dos_listas/bin/Debug/net8.0/dos_listas.exe
+C:/Users/Diseño 2/Desktop/CSharp_luis/dos_listas/bin/Debug/net8.0/dos_listas.deps.json
+C:/Users/Diseño 2/Desktop/CSharp_luis/dos_listas/bin/Debug/net8.0/dos_listas.runtimeconfig.json
+C:/Users/Diseño 2/Desktop/CSharp_luis/dos_listas/bin/Debug/net8.0/dos_listas.dll
+C:/Users/Diseño 2/Desktop/CSharp_luis/dos_listas/bin/Debug/net8.0/dos_listas.pdb
+C:/Users/Diseño 2/Desktop/CSharp_luis/dos_listas/obj/Debug/net8.0/dos_listas.dll
+C:/Users/Diseño 2/Desktop/CSharp_luis/dos_listas/obj/Debug/net8.0/refint/dos_listas.dll
+C:/Users/Diseño 2/Desktop/CSharp_luis/dos_listas/obj/Debug/net8.0/dos_listas.pdb
+C:/Users/Diseño 2/Desktop/CSharp_luis/dos_listas/obj/Debug/net8.0/dos_listas.genruntimeconfig.cache
+C:/Users/Diseño 2/Desktop/CSharp_luis/dos_listas/obj/Debug/net8.0/ref/dos_listas.dll
+/home/luis/Documentos/CSharp/dos_listas_while/bin/Debug/net8.0/dos_listas
+/home/luis/Documentos/CSharp/dos_listas_while/bin/Debug/net8.0/dos_listas.deps.json
+/home/luis/Documentos/CSharp/dos_listas_while/bin/Debug/net8.0/dos_listas.runtimeconfig.json
+/home/luis/Documentos/CSharp/dos_listas_while/bin/Debug/net8.0/dos_listas.dll
+/home/luis/Documentos/CSharp/dos_listas_while/bin/Debug/net8.0/dos_listas.pdb
+/home/luis/Documentos/CSharp/dos_listas_while/obj/Debug/net8.0/dos_listas.GeneratedMSBuildEditorConfig.editorconfig
+/home/luis/Documentos/CSharp/dos_listas_while/obj/Debug/net8.0/dos_listas.AssemblyInfoInputs.cache
+/home/luis/Documentos/CSharp/dos_listas_while/obj/Debug/net8.0/dos_listas.AssemblyInfo.cs
+/home/luis/Documentos/CSharp/dos_listas_while/obj/Debug/net8.0/dos_listas.csproj.CoreCompileInputs.cache
+/home/luis/Documentos/CSharp/dos_listas_while/obj/Debug/net8.0/dos_listas.sourcelink.json
+/home/luis/Documentos/CSharp/dos_listas_while/obj/Debug/net8.0/dos_listas.dll
+/home/luis/Documentos/CSharp/dos_listas_while/obj/Debug/net8.0/refint/dos_listas.dll
+/home/luis/Documentos/CSharp/dos_listas_while/obj/Debug/net8.0/dos_listas.pdb
+/home/luis/Documentos/CSharp/dos_listas_while/obj/Debug/net8.0/dos_listas.genruntimeconfig.cache
+/home/luis/Documentos/CSharp/dos_listas_while/obj/Debug/net8.0/ref/dos_listas.dll
